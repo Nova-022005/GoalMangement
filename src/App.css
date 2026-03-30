@@ -1,0 +1,45 @@
+/* App-specific styles */
+
+/* Smooth transitions */
+.goal-card {
+  transition: all 0.3s ease;
+}
+
+.goal-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Task form modals - z-index ordering */
+.goal-form {
+  z-index: 50;
+}
+
+.task-form {
+  z-index: 40;
+}
+
+.confirm-modal {
+  z-index: 50;
+}
+
+/* Progress bar animation */
+@keyframes slideIn {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.progress-bar {
+  animation: slideIn 0.5s ease-out;
+}
+
+/* Grid responsive adjustments for desktop only */
+.goal-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
