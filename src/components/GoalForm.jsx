@@ -7,6 +7,7 @@ export const GoalForm = ({ isOpen, onClose, onSubmit, initialData = null }) => {
       description: '',
       deadline: '',
       priority: 'Medium',
+      color: 'lightBlue',
     }
   );
 
@@ -30,6 +31,7 @@ export const GoalForm = ({ isOpen, onClose, onSubmit, initialData = null }) => {
       description: '',
       deadline: '',
       priority: 'Medium',
+      color: 'lightBlue',
     });
   };
 
@@ -113,6 +115,7 @@ export const GoalForm = ({ isOpen, onClose, onSubmit, initialData = null }) => {
                   description: '',
                   deadline: '',
                   priority: 'Medium',
+                  color: 'lightBlue',
                 });
               }}
               className="px-4 py-2 bg-gray-200 text-gray-900 rounded-lg font-medium hover:bg-gray-300 transition-colors"
