@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# SonarQube configuration (contains sensitive credentials)
+sonar-project.properties
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
